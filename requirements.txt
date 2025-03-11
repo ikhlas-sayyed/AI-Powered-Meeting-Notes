@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+whisper
+transformers
+torch
+streamlit
+requests
+sqlite3
